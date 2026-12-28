@@ -1,0 +1,4 @@
+- insert:
+    - id: output-tokens
+      name: '@local/dsh-output-tokens'
+      config: {}

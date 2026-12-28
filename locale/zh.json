@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "输出 Token 统计",
+    "description": "在输入框下方状态栏显示当前 Agent 自身的 output tokens，以及全部后代 sub agent 的 output tokens 合计（不含当前 Agent）。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Output tokens",
+    "description": "Shows the current Agent's own output tokens and the output-token subtotal of all descendant subagents in the composer status bar."
+  }
+}
